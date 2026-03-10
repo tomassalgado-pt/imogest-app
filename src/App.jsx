@@ -1602,7 +1602,7 @@ function TopBar({ onMenuClick, language, toggleLanguage, notificationCount = 0, 
           <span>{language === 'pt' ? 'PT' : 'EN'}</span>
         </button>
         <button className="icon-button" onClick={onNotificationClick}>
-          <Bell size={20} />
+          <Bell size={24} />
           {notificationCount > 0 && (
             <span className="notification-badge">{notificationCount}</span>
           )}
@@ -1657,8 +1657,8 @@ function TopBar({ onMenuClick, language, toggleLanguage, notificationCount = 0, 
 
         .icon-button {
           position: relative;
-          width: 44px;
-          height: 44px;
+          width: 48px;
+          height: 48px;
           border: none;
           background: rgba(43, 108, 176, 0.1);
           border-radius: 12px;
@@ -1667,6 +1667,12 @@ function TopBar({ onMenuClick, language, toggleLanguage, notificationCount = 0, 
           justify-content: center;
           cursor: pointer;
           color: #2b6cb0;
+          transition: all 0.2s;
+        }
+        
+        .icon-button:hover {
+          background: rgba(43, 108, 176, 0.15);
+          transform: scale(1.05);
         }
 
         .notification-badge {
